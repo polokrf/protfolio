@@ -92,7 +92,6 @@ const About = () => {
             variants={fadeInLeft}
             className="lg:w-5/12 xl:w-1/3 lg:sticky lg:top-28"
           >
-
             {/* Heading */}
             <motion.h2
               variants={fadeInUp}
@@ -118,17 +117,22 @@ const About = () => {
               variants={fadeInUp}
               className="text-slate-400 text-sm sm:text-base leading-relaxed mb-8"
             >
-             MERN-Stack developer. I design the database, build the API, ship the UI — and I care about all three being done right
-              </motion.p>
+              MERN-Stack developer. I design the database, build the API, ship
+              the UI — and I care about all three being done right
+            </motion.p>
             {/* Stats row */}
             <motion.div
               variants={fadeInUp}
               className="grid grid-cols-3 gap-3 mb-8 p-4 rounded-2xl bg-white/[0.03] border border-white/[0.06] backdrop-blur-sm ring-1 ring-inset ring-white/[0.03]"
             >
-              {stats.map((s) => (
+              {stats.map(s => (
                 <div key={s.label} className="text-center">
-                  <p className="text-lg sm:text-xl font-bold text-white">{s.value}</p>
-                  <p className="text-[10px] sm:text-xs text-slate-500 mt-0.5 leading-tight">{s.label}</p>
+                  <p className="text-lg sm:text-xl font-bold text-white">
+                    {s.value}
+                  </p>
+                  <p className="text-[10px] sm:text-xs text-slate-500 mt-0.5 leading-tight">
+                    {s.label}
+                  </p>
                 </div>
               ))}
             </motion.div>
@@ -139,7 +143,7 @@ const About = () => {
                 Tech Stack
               </p>
               <div className="flex flex-wrap gap-2">
-                {techBadges.map((tech) => (
+                {techBadges.map(tech => (
                   <span
                     key={tech}
                     className="px-2.5 py-1 text-[11px] font-medium rounded-md bg-white/[0.04] border border-white/[0.08] text-slate-400 hover:text-slate-200 hover:border-blue-500/30 transition-all duration-200 cursor-default"
@@ -151,22 +155,26 @@ const About = () => {
             </motion.div>
 
             {/* CTA row */}
-            <motion.div variants={fadeInUp} className="flex items-center gap-5 flex-wrap">
+            <motion.div
+              variants={fadeInUp}
+              className="flex items-center gap-5 flex-wrap"
+            >
               <motion.a
                 whileHover={{ x: 4 }}
                 href="#contact"
                 className="inline-flex items-center gap-2 text-sm font-semibold text-blue-400 hover:text-blue-300 transition-colors"
               >
                 Let&apos;s work together
-                <span className="material-symbols-outlined text-[16px]">arrow_forward</span>
+                <span className="material-symbols-outlined text-[16px]">
+                  arrow_forward
+                </span>
               </motion.a>
 
               <a
-                href="https://drive.google.com/file/d/1hnyDW-5PHxJUK_nJeKv0E-sH_fX4xZ1A/view?usp=sharing"
-                target='blank'
+                href="https://drive.google.com/file/d/1_qw0TyvA7oPGYy9kYv7C8_Zy8mC-WxcY/view?usp=sharing"
+                target="blank"
                 className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-400 hover:text-white border border-white/[0.08] hover:border-white/[0.2] rounded-lg px-3 py-1.5 transition-all duration-200"
               >
-               
                 Resume
               </a>
             </motion.div>
@@ -215,7 +223,9 @@ const About = () => {
                       <div
                         className={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl ${card.iconBg} flex items-center justify-center ${card.iconColor} group-hover:scale-110 transition-transform duration-300`}
                       >
-                        <span className="material-symbols-outlined text-[20px]">{card.icon}</span>
+                        <span className="material-symbols-outlined text-[20px]">
+                          {card.icon}
+                        </span>
                       </div>
                     </div>
 
